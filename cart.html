@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>سلة المشتريات | مفتاح السعادة</title>
+    <meta name="description" content="راجع سلة مشترياتك وتابع لإتمام الطلب. استمتع بأفضل تجربة تسوق إلكتروني.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="سلة التسوق - مفتاح السعادة">
+    <meta property="og:description" content="تأكد من اختياراتك وتابع لإتمام طلبك.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=1200">
+
+    <meta name="theme-color" content="#0b6ffb">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Miftah <span class="logo-highlight">Saada</span></span>
+            </a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="admin.html" class="user-icon" title="حسابي / الإدارة" style="color: var(--dark-color); font-size: 1.3rem; transition: 0.3s; padding: 5px; margin-left: 10px;">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container section-padding">
+        <div class="page-header" style="text-align: center; margin-bottom: 40px; display: flex; justify-content: center;">
+            <h1 style="font-size: 2rem; color: var(--dark-color); position: relative; display: inline-block; padding-bottom: 15px; margin: 0;">
+                سلة المشتريات
+                <span style="position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: 80px; height: 4px; background: var(--primary-color); border-radius: 2px;"></span>
+            </h1>
+        </div>
+        
+        <div class="cart-layout" style="display: grid; grid-template-columns: 1fr; gap: 30px; max-width: 1000px; margin: 0 auto;">
+            
+            <div class="cart-items" style="background: var(--white); border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); padding: 20px; border: 1px solid var(--border-color);">
+                
+                <!-- Cart Item Card -->
+                <div class="cart-item" style="display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; padding: 20px; border-bottom: 1px solid var(--border-color); gap: 20px;">
+                    <div style="display: flex; align-items: center; gap: 20px; flex: 1; min-width: 250px;">
+                        <img src="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=200" alt="Samsung Galaxy S23 Ultra" style="width: 100px; height: 100px; object-fit: contain; background: var(--light-color); border-radius: 15px; padding: 10px;">
+                        <div>
+                            <span class="category" style="color: var(--primary-color); font-size: 0.85rem; font-weight: bold; background: rgba(11, 111, 251, 0.1); padding: 3px 10px; border-radius: 10px;">Samsung</span>
+                            <h3 style="margin-top: 5px; font-size: 1.1rem; color: var(--dark-color);" dir="ltr" align="right">Samsung Galaxy S23 Ultra</h3>
+                            <div style="color: var(--gray); font-size: 0.95rem; margin-top: 5px;">256GB - أسود</div>
+                        </div>
+                    </div>
+                    
+                    <div class="item-price" style="font-weight: 800; font-size: 1.2rem; color: var(--dark-color);">
+                        10,500 درهم
+                    </div>
+                    
+                    <div class="qty-control" style="background: var(--light-color); border-radius: 12px; padding: 5px 10px; display: flex; align-items: center; border: 1px solid #e9ecef;">
+                        <button class="qty-increase" style="background: transparent; border: none; font-size: 20px; cursor: pointer; color: var(--dark-color); padding: 5px 10px;">+</button>
+                        <input type="number" value="1" min="1" style="width: 40px; text-align: center; border: none; background: transparent; font-weight: bold; font-size: 16px;">
+                        <button class="qty-decrease" style="background: transparent; border: none; font-size: 20px; cursor: pointer; color: var(--dark-color); padding: 5px 10px;">-</button>
+                    </div>
+                    
+                    <div class="item-total" style="font-weight: 800; font-size: 1.2rem; color: var(--primary-color);">
+                        10,500 درهم
+                    </div>
+                    
+                    <button class="btn btn-outline" style="border-color: #ff3b30; color: #ff3b30; padding: 10px 15px; border-radius: 10px;" title="حذف">
+                        <i class="fas fa-trash"></i>
+                    </button>
+                </div>
+                <!-- End of Cart Item Card -->
+                
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary" style="background: linear-gradient(135deg, var(--light-color), #ffffff); border-radius: 20px; padding: 30px; border: 1px solid var(--border-color); box-shadow: 0 5px 15px rgba(0,0,0,0.02);">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; padding-bottom: 20px; border-bottom: 2px dashed #dee2e6;">
+                    <span style="font-size: 1.2rem; font-weight: bold; color: var(--dark-color);">إجمالي الطلب:</span>
+                    <span class="current" style="font-size: 2rem; font-weight: 800; color: var(--primary-color);">10,500 درهم</span>
+                </div>
+                
+                <a href="checkout.html" class="btn btn-primary w-100" style="padding: 18px; font-size: 1.2rem; border-radius: 12px; box-shadow: 0 8px 20px rgba(11, 111, 251, 0.3); text-align: center; display: block;">
+                    متابعة لإتمام الطلب <i class="fas fa-arrow-left" style="margin-right: 10px;"></i>
+                </a>
+                <div style="text-align: center; margin-top: 15px; color: var(--gray); font-size: 0.9rem;">
+                    <i class="fas fa-shield-alt" style="margin-left: 5px; color: #28a745;"></i> تسوق آمن 100% | الدفع عند الاستلام
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <footer class="footer text-center" style="padding-bottom: 20px;">
+        <p>جميع الحقوق محفوظة &copy; 2026 مفتاح السعادة</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/212635939690" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Supabase SDK & Config -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

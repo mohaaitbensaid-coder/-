@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta Tags -->
+    <title>إتمام الطلب | مفتاح السعادة</title>
+    <meta name="description" content="أدخل بياناتك لتأكيد الطلب والحصول على منتجاتك في أقرب وقت.">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="تأكيد الطلب - مفتاح السعادة">
+    <meta property="og:description" content="خطوة واحدة تفصلك عن الحصول على أفضل الإلكترونيات.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?auto=format&fit=crop&q=80&w=1200">
+
+    <meta name="theme-color" content="#0b6ffb">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-text">Miftah <span class="logo-highlight">Saada</span></span>
+            </a>
+            <nav class="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="shop.html">المتجر</a></li>
+                    <li><a href="contact.html">تواصل معنا</a></li>
+                </ul>
+            </nav>
+            <div class="nav-icons">
+                <a href="admin.html" class="user-icon" title="حسابي / الإدارة" style="color: var(--dark-color); font-size: 1.3rem; transition: 0.3s; padding: 5px; margin-left: 10px;">
+                    <i class="fas fa-user-circle"></i>
+                </a>
+                <a href="cart.html" class="cart-icon">
+                    <i class="fas fa-shopping-cart"></i>
+                    <span class="cart-count">0</span>
+                </a>
+                <button class="mobile-menu-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="container section-padding">
+        <div style="max-width: 600px; margin: 0 auto;">
+            <h1 class="text-center">إتمام الطلب</h1>
+            
+            <form class="checkout-form" action="#" method="POST">
+                <div class="form-group">
+                    <label for="name">الاسم الكامل</label>
+                    <input type="text" id="name" class="form-control" required placeholder="أدخل اسمك الكامل">
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">رقم الهاتف</label>
+                    <input type="tel" id="phone" class="form-control" required placeholder="06XXXXXXXX">
+                </div>
+                
+                <div class="form-group">
+                    <label for="address">العنوان</label>
+                    <textarea id="address" class="form-control" rows="3" required placeholder="أدخل عنوان التوصيل بالتفصيل"></textarea>
+                </div>
+
+                <div class="form-group">
+                    <div style="padding: 15px; background: var(--white); border-radius: 8px; border: 1px solid var(--border-color); margin-bottom: 20px;">
+                        <h4>طريقة الدفع</h4>
+                        <div style="margin-top: 10px;">
+                            <label style="display: flex; align-items: center; gap: 10px; cursor: pointer;">
+                                <input type="radio" name="payment" checked>
+                                <i class="fas fa-money-bill-wave text-primary"></i> الدفع عند الاستلام
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn btn-primary w-100" style="font-size: 18px; padding: 15px;">تأكيد الطلب</button>
+            </form>
+        </div>
+    </div>
+
+    <footer class="footer text-center" style="padding-bottom: 20px;">
+        <p>جميع الحقوق محفوظة &copy; 2026 مفتاح السعادة</p>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/212635939690" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Supabase SDK & Config -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

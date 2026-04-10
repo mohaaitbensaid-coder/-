@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إنشاء حساب جديد | مفتاح السعادة</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #0b6ffb;
+            --dark: #1f2937;
+            --gray: #6b7280;
+            --light: #f3f4f6;
+            --white: #ffffff;
+            --success: #10b981;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Tajawal', sans-serif; }
+
+        body {
+            background-color: var(--light);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .login-card {
+            background: var(--white);
+            width: 100%;
+            max-width: 500px;
+            padding: 45px 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .login-card .logo {
+            font-size: 2.2rem;
+            font-weight: 800;
+            margin-bottom: 5px;
+            color: var(--dark);
+        }
+
+        .login-card .logo span { color: var(--primary); }
+
+        .login-card p {
+            color: var(--gray);
+            margin-bottom: 30px;
+            font-size: 1.1rem;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+            text-align: right;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-group input {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            font-size: 1rem;
+            background: #f9fafb;
+            transition: 0.3s;
+        }
+
+        .form-group input:focus {
+            outline: none;
+            border-color: var(--primary);
+            background: var(--white);
+            box-shadow: 0 0 0 4px rgba(11, 111, 251, 0.1);
+        }
+
+        .checkbox-group {
+            display: flex;
+            align-items: flex-start;
+            gap: 12px;
+            text-align: right;
+            margin-top: 20px;
+            margin-bottom: 25px;
+            background: rgba(11, 111, 251, 0.05);
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid rgba(11, 111, 251, 0.2);
+        }
+
+        .checkbox-group input {
+            width: 20px;
+            height: 20px;
+            accent-color: var(--primary);
+            cursor: pointer;
+            margin-top: 2px;
+        }
+
+        .checkbox-group label {
+            font-size: 0.95rem;
+            color: var(--dark);
+            line-height: 1.5;
+            cursor: pointer;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: var(--white);
+            border: none;
+            padding: 18px;
+            width: 100%;
+            border-radius: 12px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .btn:hover { background: #0056b3; box-shadow: 0 8px 20px rgba(11, 111, 251, 0.3); }
+
+        .success-msg {
+            color: var(--success);
+            font-size: 1rem;
+            margin-top: 15px;
+            display: none;
+            font-weight: bold;
+            background: rgba(16, 185, 129, 0.1);
+            padding: 15px;
+            border-radius: 8px;
+        }
+
+        /* Floating WhatsApp Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background-color: #25d366;
+            color: #fff;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            text-align: center;
+            font-size: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            z-index: 9999;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            animation: pulse-whatsapp 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            background-color: #128c7e;
+            transform: scale(1.1);
+            color: #fff;
+        }
+
+        @keyframes pulse-whatsapp {
+            0% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.7); }
+            70% { box-shadow: 0 0 0 15px rgba(37, 211, 102, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(37, 211, 102, 0); }
+        }
+
+        @media (max-width: 768px) {
+            .whatsapp-float {
+                width: 50px;
+                height: 50px;
+                bottom: 20px;
+                right: 20px;
+                font-size: 25px;
+            }
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="login-card">
+        <a href="index.html" style="text-decoration:none;"><div class="logo">Miftah <span>Saada</span></div></a>
+        <p>إنشاء حساب جديد كعميل</p>
+
+        <form id="registerForm">
+            <div class="form-group">
+                <label>الاسم الكامل</label>
+                <input type="text" id="userName" placeholder="الاسم الكامل" required>
+            </div>
+
+            <div class="form-group">
+                <label>رقم الهاتف المفضل</label>
+                <input type="tel" id="userPhone" dir="ltr" placeholder="+212 600-000000" required>
+            </div>
+            
+            <div class="form-group">
+                <label>البريد الإلكتروني</label>
+                <input type="email" id="userEmail" placeholder="example@email.com" required>
+            </div>
+            
+            <div class="form-group">
+                <label>تأمين الحساب بكلمة مرور</label>
+                <input type="password" id="userPass" placeholder="••••••••" required>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="marketingOptIn" checked>
+                <label for="marketingOptIn">
+                    <strong>أرغب في الحصول على الإشعارات:</strong><br>
+                    أوافق على استلام تنبيهات حصرية عبر الواتساب أو الإيميل عند وصول منتجات جديدة وتخفيضات خاصة بمتجر مفتاح السعادة.
+                </label>
+            </div>
+
+            <button type="submit" class="btn"><i class="fas fa-user-plus" style="margin-left: 8px;"></i> إنشاء حسابي الآن</button>
+            <div id="successMsg" class="success-msg"><i class="fas fa-check-circle"></i> تم تسجيلك بنجاح! شكراً لانضمامك إلينا سيتم تحويلك...</div>
+        </form>
+        
+        <div style="margin-top: 25px; font-size: 1rem;">
+            <p style="color:var(--dark); display:inline;">لديك حساب بالفعل؟</p>
+            <a href="login.html" style="color: var(--primary); text-decoration: none; font-weight: bold; margin-right:5px;">تسجيل الدخول</a>
+        </div>
+    </div>
+
+    <script>
+        const regForm = document.getElementById('registerForm');
+        regForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const btn = regForm.querySelector('.btn');
+            const originalText = btn.innerHTML;
+            const name = document.getElementById('userName').value.trim();
+            const phone = document.getElementById('userPhone').value.trim();
+            const email = document.getElementById('userEmail').value.trim();
+            const password = document.getElementById('userPass').value;
+            const optIn = document.getElementById('marketingOptIn').checked;
+
+            if (!window.supabaseClient) {
+                alert("خطأ: لم يتم اكتشاف Supabase!");
+                return;
+            }
+
+            btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> جاري إنشاء الحساب...';
+            btn.disabled = true;
+
+            // 1. Sign up with Supabase Auth
+            const { data, error: authError } = await window.supabaseClient.auth.signUp({
+                email: email,
+                password: password,
+                options: {
+                    data: {
+                        full_name: name,
+                        phone: phone
+                    }
+                }
+            });
+
+            if (authError) {
+                console.error("Auth Error:", authError);
+                alert("حدث خطأ أثناء التسجيل: " + authError.message);
+                btn.innerHTML = originalText;
+                btn.disabled = false;
+                return;
+            }
+
+            // 2. Save additional data to customers table
+            const { error: dbError } = await window.supabaseClient.from('customers').insert([{
+                id: data.user.id, // Link to the Auth user
+                name,
+                phone,
+                email,
+                opt_in: optIn
+            }]);
+
+            if (dbError) {
+                console.error("Database Error:", dbError);
+                // Note: We don't block the user if only the meta-save fails
+            }
+
+            // Success UI
+            const successMsg = document.getElementById('successMsg');
+            if (successMsg) successMsg.style.display = 'block';
+            regForm.reset();
+            btn.style.display = 'none';
+
+            setTimeout(() => {
+                window.location.href = 'index.html';
+            }, 3000);
+        });
+    </script>
+    <!-- Supabase SDK & Config -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="js/supabase.js"></script>
+
+    <script src="js/main.js"></script>
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/212635939690" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+</body>
+</html>
